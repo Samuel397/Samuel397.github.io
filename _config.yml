@@ -1,0 +1,17 @@
+title: "Security Writeups"
+description: "Segurança ofensiva na prática — hardware/RFID, web e infraestrutura."
+# Troque pelos seus dados:
+author: "seu-nome"
+# url: "https://seudominio.com"   # se hospedar na sua infra
+# baseurl: ""                     # ex.: "/blog" se for subpasta
+
+theme: minima          # tema nativo do GitHub Pages (zero setup)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+minima:
+  skin: dark
+
+# Mostra data e tags nos posts
+show_excerpts: true
